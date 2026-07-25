@@ -3,7 +3,7 @@ import { Controller } from "@hotwired/stimulus";
 type RouteHandlingFn = (e: Event) => void;
 
 export default class extends Controller {
-  routeableTargets:     HTMLElement[];
+  letrouteableTargets:     HTMLElement[];
   routeableTarget:      HTMLElement;
   hasRouteableTarget:   boolean;
 
@@ -32,7 +32,7 @@ export default class extends Controller {
         collection.forEach(col => col.addEventListener(listenerType, handlerFn));
         break;
       case "remove":
-        collection.forEach(col => col.addEventListener(listenerType, handlerFn));
+        collection.forEach(col => col.removeEventListener(listenerType, handlerFn));
         break;
     }
   }
