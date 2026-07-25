@@ -1,6 +1,7 @@
 {
   "name": "hiro-admin",
   "version": "1.4.1",
+  "packageManager": "bun@1.1.36",
   "type": "module",
   "main": "docs/index.html",
   "description": "A web starter kit to help build web products faster.",
@@ -79,7 +80,7 @@
     ".node-version",
     "gulpfile.js",
     "package.json",
-    "package-lock.json",
+    "bun.lockb",
     "version.json",
     "webpack.config.js",
     "sample"

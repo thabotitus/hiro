@@ -36,7 +36,6 @@ const BROSWER_SYNC_NAME = "tts-web-starter-kit";
 const VERSION_SOURCES   = [
   "./version.json",
   "./package.json",
-  "./package-lock.json",
 ];
 
 const DOWNLOADS_FOLDER        = "./downloads/";
