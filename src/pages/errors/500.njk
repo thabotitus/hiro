@@ -1,0 +1,34 @@
+{% extends "base.njk" %}
+{% block css %}
+  <link href="../../css/app.min.css" rel="stylesheet">
+  {% endblock %}
+  {% block js %}
+    <script type="text/javascript" src="../../js/app.min.js"></script>
+  {% endblock %}
+  {% block manifest %}
+    <link rel="manifest" href="../../manifest.json"/>
+  {% endblock %}
+  {% from 'macros/page_header.njk' import header %}
+  {% block content %}
+    <div class="hi-layout">
+      {% include "partials/sidebar.njk" %}
+      <div class="hi-layout__main">
+        {% include "partials/topbar.njk" %}
+        <div class="hi-layout__content">
+          {{ header(title="Error 500", subtitle="Server error") }}
+          <div class="hi-yield">
+            <div class="hi-card">
+              <div class="hi-card__main">
+                Something went wrong while processing your request.
+              </div>
+              <div class="hi-card__footer">
+                <a data-url="/pages/home.html" class="hi-btn btn btn-primary" data-routes-target="routeable">
+                  Go To Dashboard
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  {% endblock %}
